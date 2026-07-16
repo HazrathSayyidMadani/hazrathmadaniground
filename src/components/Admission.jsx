@@ -44,7 +44,7 @@ function Admission() {
                 <li key={item}><span style={{ color: "var(--accent)" }}>✓</span> {item}</li>
               ))}
             </ul>
-            <a href="/Prospectus.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border-2 border-white px-6 py-3 rounded-xl font-semibold hover:bg-white hover:text-[var(--primary)] transition">
+            <a href="Prospectus.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border-2 border-white px-6 py-3 rounded-xl font-semibold hover:bg-white hover:text-[var(--primary)] transition">
               <FaDownload /> Download Prospectus
             </a>
           </div>
