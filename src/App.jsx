@@ -22,7 +22,7 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-white scroll-smooth" style={theme}>
+    <div className="min-h-screen bg-white scroll-smooth overflow-x-hidden w-full" style={theme}>
       <Navbar />
       <main>
         <Hero />
