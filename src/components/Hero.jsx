@@ -28,7 +28,7 @@ function Hero() {
             Admissions Open 2026-27
           </a>
           <a
-            href="/Prospectus.pdf"
+            href="Prospectus.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center border-2 border-white px-6 sm:px-8 py-3 rounded-xl font-semibold hover:bg-white transition hover:text-[var(--primary)]"
